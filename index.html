@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>색상 팔레트 생성기</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎨 색상 팔레트</h1>
+            <p>원하는 분위기나 테마를 입력하면 색상 조합을 만들어드려요</p>
+        </div>
+
+        <div class="input-section">
+            <div class="input-group">
+                <input 
+                    type="text" 
+                    class="prompt-input" 
+                    placeholder="예: 따뜻한 가을, 시원한 바다, 고급스러운 브랜드, 활기찬 여름..."
+                    id="promptInput"
+                >
+                <button class="generate-btn" id="generateBtn">
+                    ✨ 생성하기
+                </button>
+            </div>
+            
+            <div class="suggestions" id="suggestions"></div>
+        </div>
+
+        <div class="palette-container" id="paletteContainer">
+            <div class="palette-title" id="paletteTitle"></div>
+            <div class="palette" id="palette"></div>
+            <div class="actions">
+                <button class="action-btn" id="copyAllBtn">📋 전체 복사</button>
+                <button class="action-btn" id="saveBtn">💾 저장하기</button>
+                <button class="action-btn" id="regenerateBtn">🔄 다시 생성</button>
+            </div>
+        </div>
+    </div>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
